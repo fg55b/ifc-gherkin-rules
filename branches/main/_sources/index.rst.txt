@@ -1,0 +1,216 @@
+
+IFC Gherkin Rules Documentation
+===============================
+
+This documentation contains the feature definitions and step implementations
+used for IFC-based rule validation in Gherkin format as used by the bSI
+validation service.
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Contents
+
+   features/index
+   steps/index
+                         
+.. list-table:: Version history
+   :header-rows: 1
+
+   * - rule
+     - v0.6.6
+   * - ``ALB000``
+     - n/a
+   * - ``ALB002``
+     - n/a
+   * - ``ALB003``
+     - v1
+   * - ``ALB004``
+     - v1
+   * - ``ALB005``
+     - v1
+   * - ``ALB010``
+     - n/a
+   * - ``ALB012``
+     - n/a
+   * - ``ALB015``
+     - v2
+   * - ``ALB021``
+     - v1
+   * - ``ALB022``
+     - v1
+   * - ``ALB023``
+     - v2
+   * - ``ALB030``
+     - n/a
+   * - ``ALB031``
+     - n/a
+   * - ``ALB032``
+     - n/a
+   * - ``ALS000``
+     - n/a
+   * - ``ALS004``
+     - n/a
+   * - ``ALS005``
+     - v1
+   * - ``ALS006``
+     - v1
+   * - ``ALS007``
+     - v3
+   * - ``ALS008``
+     - v1
+   * - ``ALS010``
+     - v1
+   * - ``ALS011``
+     - v1
+   * - ``ALS012``
+     - v1
+   * - ``ALS015``
+     - v2
+   * - ``ALS016``
+     - v1
+   * - ``ALS017``
+     - n/a
+   * - ``ANN000``
+     - n/a
+   * - ``ASM000``
+     - v1
+   * - ``AXG000``
+     - n/a
+   * - ``BBX000``
+     - n/a
+   * - ``BBX001``
+     - n/a
+   * - ``BLT000``
+     - n/a
+   * - ``BLT001``
+     - v1
+   * - ``BLT002``
+     - n/a
+   * - ``BLT003``
+     - v2
+   * - ``BRP001``
+     - n/a
+   * - ``BRP002``
+     - n/a
+   * - ``BRP003``
+     - n/a
+   * - ``CLS000``
+     - n/a
+   * - ``CTX000``
+     - n/a
+   * - ``GDP000``
+     - n/a
+   * - ``GEM001``
+     - v2
+   * - ``GEM002``
+     - v1
+   * - ``GEM003``
+     - v1
+   * - ``GEM004``
+     - v2
+   * - ``GEM005``
+     - v1
+   * - ``GEM011``
+     - v1
+   * - ``GEM051``
+     - v2
+   * - ``GEM052``
+     - v2
+   * - ``GEM111``
+     - v1
+   * - ``GEM112``
+     - n/a
+   * - ``GEM113``
+     - n/a
+   * - ``GRF000``
+     - n/a
+   * - ``GRF001``
+     - v1
+   * - ``GRF002``
+     - n/a
+   * - ``GRF003``
+     - n/a
+   * - ``GRF004``
+     - n/a
+   * - ``GRF006``
+     - n/a
+   * - ``GRF007``
+     - n/a
+   * - ``GRP000``
+     - n/a
+   * - ``GRP001``
+     - v1
+   * - ``IFC101``
+     - v1
+   * - ``IFC102``
+     - v2
+   * - ``IFC105``
+     - n/a
+   * - ``LAY000``
+     - n/a
+   * - ``LIP000``
+     - n/a
+   * - ``LIP002``
+     - n/a
+   * - ``LOP000``
+     - n/a
+   * - ``MAT000``
+     - v1
+   * - ``MPD001``
+     - n/a
+   * - ``OJP000``
+     - n/a
+   * - ``OJP001``
+     - v2
+   * - ``OJT001``
+     - v2
+   * - ``PJS000``
+     - n/a
+   * - ``PJS001``
+     - n/a
+   * - ``PJS002``
+     - v2
+   * - ``PJS003``
+     - n/a
+   * - ``PJS101``
+     - v1
+   * - ``POR000``
+     - v1
+   * - ``PSE001``
+     - v2
+   * - ``PSE002``
+     - n/a
+   * - ``QTY000``
+     - v1
+   * - ``QTY001``
+     - n/a
+   * - ``SPA000``
+     - v1
+   * - ``SPS001``
+     - v1
+   * - ``SPS002``
+     - v2
+   * - ``SPS003``
+     - v1
+   * - ``SPS004``
+     - v1
+   * - ``SPS005``
+     - n/a
+   * - ``SPS006``
+     - v1
+   * - ``SPS007``
+     - v2
+   * - ``SPS008``
+     - n/a
+   * - ``SWE001``
+     - n/a
+   * - ``SWE002``
+     - n/a
+   * - ``SYS001``
+     - v1
+   * - ``TAS001``
+     - n/a
+   * - ``VER000``
+     - n/a
+   * - ``VRT000``
+     - n/a
